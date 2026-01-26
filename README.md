@@ -1,4 +1,4 @@
-📘 HTML Complete Course – Zero to Advanced
+# 📘 HTML Complete Course – Zero to Advanced
 
 A complete **HTML course** designed for **beginners to advanced learners**, where **each HTML tag is organized in a separate folder** for better understanding, practice, and real-world usage.
 
@@ -32,8 +32,6 @@ Example structure:
 ┣ 📁 input-types
 ┗ 📁 html5-features
 
-yaml
-Copy code
 
 ---
 
@@ -76,7 +74,7 @@ Frontend Developer | Full Stack (In Progress) | AI Enthusiast
 ## ⭐ Support
 If this repository helps you, please **give it a star ⭐** and share it with others.
 
- Note
-This course is **practice-oriented**. Every folder focuses on **one HTML tag** to make learning simple and effective.
-
 ---
+
+## 📌 Note
+This course is **practice-oriented**. Every folder focuses on **one HTML tag** to make learning simple and effective.
